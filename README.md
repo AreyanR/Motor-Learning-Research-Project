@@ -121,7 +121,7 @@ The second phase focused on building a fully interactive game within PsychoPy’
 **Phase 3: Asset Creation and Animation**  
 The final phase enhanced the visual and interactive experience through custom art and animation. Character animations were implemented using frame-by-frame sequences, and consistent visual assets were created for all 15 levels.
 
-## Developer Notes
+## Innovations
 
 This project demonstrates how PsychoPy can be pushed far beyond its typical use in structured lab tasks. By integrating precise motor tracking with real-time physics, animation, and interactive gameplay, the system transforms a traditional behavioral task into a fully immersive experience.
 
