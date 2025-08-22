@@ -3,10 +3,10 @@
 ## Preview
 
 
-| Main Menu | Difficulty Selection |
-|:---:|:---:|
 | ![Preview1](imgs/preview1.png) | ![Preview2](imgs/preview2.png) |
+| --- | --- |
 ## Overview
+
 
 This project is an interactive 2D side-scrolling platformer game developed to study motor learning and muscle coordination. The game serves as a behavioral experiment designed to run in PsychoPy and is controlled using the PSURP (PsychoPy Serial USB Response Pad) from Black Box Toolkit: [https://www.blackboxtoolkit.com/psurp.html](https://www.blackboxtoolkit.com/psurp.html).
 
