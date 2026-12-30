@@ -1,0 +1,5 @@
+# Session files saved by the experiment
+Game/data/*
+PSURP/data/*
+!Game/data/.gitkeep
+!PSURP/data/.gitkeep
