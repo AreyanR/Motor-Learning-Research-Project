@@ -24,7 +24,7 @@ The experiment uses two of the five buttons. One lifts the dinosaur, and the oth
 - **Force-based movement:** each reading is scaled to the participant's own range and drives the movement, with gravity pulling the dinosaur back down.
 - **Real-time scoring:** the game tracks how much of each arc the participant traces and turns it into an accuracy percentage.
 - **A game engine inside PsychoPy:** PsychoPy is made for lab experiments, not games, so I built the physics, collision detection, side-scrolling camera and animation from scratch.
-- **15 levels:** each has its own arc layout and custom artwork.
+- **15 levels:** each has its own arc layout, with mostly custom assets.
 - **Session records:** participant ID, session, date, score and accuracy are saved automatically.
 
 ## How a session works
